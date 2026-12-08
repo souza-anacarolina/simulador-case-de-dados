@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Case de Dados",
+  "description": "Simulador para treinamento de cases técnicos e de negócio em Análise de Dados e Engenharia de Dados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
