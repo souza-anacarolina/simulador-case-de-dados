@@ -17,6 +17,9 @@
 
 O **Simulador de Case de Dados** foi criado para apoiar a preparação prática para processos seletivos nas áreas de **Análise de Dados** e **Engenharia de Dados**. Em vez de apenas listar perguntas teóricas, a aplicação gera cenários realistas de negócio e infraestrutura, oculta o roteiro de resposta para estimular o raciocínio ativo e avalia a solução proposta pela pessoa candidata.
 
+<img width="850" height="622" alt="simulador-case-dados" src="https://github.com/user-attachments/assets/3a84e74b-e9f0-4cc7-987b-1d6e3fa9bd0c" />
+
+
 ---
 
 ## ✨ Funcionalidades
